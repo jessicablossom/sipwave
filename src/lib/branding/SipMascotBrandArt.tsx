@@ -89,9 +89,19 @@ function SipMascotSvg({ size, gradientId }: SipMascotSvgProps) {
   );
 }
 
-function IconBrandArt({ width, height }: { width: number; height: number }) {
-  const mascotSize = Math.round(Math.min(width, height) * 0.52);
-  const radius = Math.round(Math.min(width, height) * 0.22);
+function IconBrandArt({
+  width,
+  height,
+  maskable = false,
+}: {
+  width: number;
+  height: number;
+  maskable?: boolean;
+}) {
+  const mascotSize = Math.round(
+    Math.min(width, height) * (maskable ? 0.38 : 0.52),
+  );
+  const radius = maskable ? 0 : Math.round(Math.min(width, height) * 0.22);
 
   return (
     <div
@@ -105,7 +115,10 @@ function IconBrandArt({ width, height }: { width: number; height: number }) {
         borderRadius: radius,
       }}
     >
-      <SipMascotSvg size={mascotSize} gradientId="sip-brand-icon-gradient" />
+      <SipMascotSvg
+        size={mascotSize}
+        gradientId={maskable ? "sip-brand-maskable-gradient" : "sip-brand-icon-gradient"}
+      />
     </div>
   );
 }
@@ -201,5 +214,11 @@ export function SipMascotBrandArt({
     return <ShareBrandArt width={width} height={height} />;
   }
 
-  return <IconBrandArt width={width} height={height} />;
+  return (
+    <IconBrandArt
+      width={width}
+      height={height}
+      maskable={variant === "maskable"}
+    />
+  );
 }

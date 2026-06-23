@@ -18,4 +18,25 @@ export const OG_IMAGE_ALT = "SipWave — daily water tracker app";
 
 export const ICON_SIZE = 512;
 
+export const ICON_SIZE_192 = 192;
+
 export const APPLE_ICON_SIZE = 180;
+
+export const MANIFEST_PATH = "/manifest.webmanifest";
+
+export const PWA_SCOPE = "/";
+
+export const PWA_START_URL = "/";
+
+export const PWA_DISPLAY = "standalone" as const;
+
+export const PWA_ORIENTATION = "portrait" as const;
+
+export const PWA_CATEGORIES = ["health", "lifestyle", "utilities"] as const;
+
+export const PWA_SHORTCUT_LOG_WATER = {
+  name: "Log water",
+  short_name: "Log",
+  description: "Open SipWave to track hydration",
+  url: PWA_START_URL,
+} as const;

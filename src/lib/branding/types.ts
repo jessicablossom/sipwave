@@ -1,1 +1,1 @@
-export type SipBrandArtVariant = "icon" | "share";
+export type SipBrandArtVariant = "icon" | "maskable" | "share";

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import {
+  MANIFEST_PATH,
   OG_IMAGE_ALT,
   OG_IMAGE_HEIGHT,
   OG_IMAGE_WIDTH,
@@ -17,6 +18,7 @@ export function buildSiteMetadata(): Metadata {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     applicationName: SITE_NAME,
+    manifest: MANIFEST_PATH,
     appleWebApp: {
       capable: true,
       statusBarStyle: "default",
