@@ -7,7 +7,6 @@ import type { SetupMethod, UserProfile } from "@/lib/types/water";
 import { GlassButton } from "@/components/ui/GlassButton";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { WaterMascot } from "@/components/ui/WaterMascot";
-import { HydrationHeroIllustration } from "@/components/illustrations";
 import { useLocale } from "@/contexts/LocaleContext";
 
 interface OnboardingFlowProps {
@@ -82,8 +81,7 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
     <div className="mx-auto flex min-h-[70vh] w-full max-w-md flex-col justify-center gap-6 px-4 py-10 pt-16 lg:max-w-lg">
       {step === "welcome" && (
         <GlassCard variant="hero" className="text-center">
-          <HydrationHeroIllustration className="mx-auto mb-4" />
-          <WaterMascot mood="idle" size="md" className="mb-3" />
+          <WaterMascot mood="idle" size="lg" className="mb-4" />
           <h1 className="text-3xl font-bold tracking-tight text-sip-950">
             {t.appName}
           </h1>

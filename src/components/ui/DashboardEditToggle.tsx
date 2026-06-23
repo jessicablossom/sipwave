@@ -22,7 +22,7 @@ export function DashboardEditToggle() {
       className={
         isEditMode
           ? "flex h-9 items-center gap-1.5 rounded-full border border-sip-500/45 bg-sip-500/20 px-3 py-1.5 text-xs font-semibold text-sip-900 shadow-[0_8px_24px_-12px_rgba(14,165,233,0.35)] ring-1 ring-inset ring-sip-400/30 backdrop-blur-xl transition hover:bg-sip-500/30"
-          : `flex h-9 items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-sip-950 transition hover:bg-white/45 ${GLASS_TRIGGER}`
+          : `flex h-9 items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-sip-900 shadow-[0_8px_24px_-12px_rgba(14,165,233,0.2)] transition hover:bg-white/60 ${GLASS_TRIGGER}`
       }
     >
       <LayoutEditIcon size={iconSizes.sm} className="text-current" />

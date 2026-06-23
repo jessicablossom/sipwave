@@ -38,9 +38,8 @@ export function AquaApp() {
   } = useWaterTracker();
 
   useEffect(() => {
-    setDashboardMounted(true);
-    return () => setDashboardMounted(false);
-  }, [setDashboardMounted]);
+    setDashboardMounted(isReady && profile !== null);
+  }, [isReady, profile, setDashboardMounted]);
 
   if (!isReady) {
     return (
