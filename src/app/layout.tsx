@@ -1,8 +1,9 @@
-import type { Metadata, Viewport } from "next";
+import type { Viewport } from "next";
 import { Outfit } from "next/font/google";
 import { AppProviders } from "@/components/providers/AppProviders";
 import { AppAnalytics } from "@/components/analytics/AppAnalytics";
 import { AmbientScene } from "@/components/illustrations";
+import { buildSiteMetadata } from "@/lib/branding";
 import { SIP_PALETTE } from "@/lib/constants/colors";
 import "./globals.css";
 
@@ -12,15 +13,7 @@ const outfit = Outfit({
   weight: ["400", "500", "600", "700"],
 });
 
-export const metadata: Metadata = {
-  title: "SipWave — Water Tracker",
-  description: "Track your daily water intake with a modern, fluid experience.",
-  appleWebApp: {
-    capable: true,
-    statusBarStyle: "default",
-    title: "SipWave",
-  },
-};
+export const metadata = buildSiteMetadata();
 
 export const viewport: Viewport = {
   themeColor: SIP_PALETTE[200],
